@@ -1,0 +1,22 @@
+// Project variables
+// Note: Prefer using framework variables
+
+//$blue: #1a608b;
+$blue: #3D8EDA;
+$inactive: #c8c7c7;
+//
+//$text-color: #333;
+
+//$primary-color: $blue;
+//$sub-color: $primary-color;
+
+//$font: 'Open Sans', serif;
+$font: 'Roboto', sans-serif;
+$sub-font: 'Montserrat' sans-serif;
+
+// Project mixins
+
+// Custom fonts
+:root {
+  --content-size: 840px;
+}

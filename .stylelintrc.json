@@ -1,0 +1,10 @@
+{
+  "customSyntax": "postcss-scss",
+  "rules": {
+    "block-no-empty": null,
+    "color-no-invalid-hex": true,
+    "comment-no-empty": null,
+    "declaration-block-no-duplicate-properties": null,
+    "no-duplicate-selectors": null
+  }
+}
